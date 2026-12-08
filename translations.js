@@ -15,7 +15,7 @@ window.RSB_TRANSLATIONS = {
     formation:"FORMATION · 2–4–4", forward:"Attaquant", midfielder:"Milieu", defender:"Défenseur", goalkeeper:"Gardien",
     squadNote:"",
     matchEyebrow:"À VOS AGENDAS", matchTitle:"Le prochain <em>rendez-vous.</em>", competition:"BOTOLA PRO · JOURNÉE 2",
-    home:"À domicile", away:"À l’extérieur", zemmamra:"Colombe FC", match:"MATCH",
+    home:"À domicile", away:"À l’extérieur", zemmamra:"AS FAR", match:"MATCH",
     dateLabel:"DATE", matchDate:"Mercredi 09 Decembre 2026", timeLabel:"COUP D’ENVOI", matchTime:"20h00 (heure du Maroc)",
     stadiumLabel:"STADE", stadium:"Stade municipal de Berkane", matchFooter:"Ensemble derrière les Oranges.",
     matchNote:"Horaire indicatif d’après les calendriers sportifs consultés ; vérifiez les annonces officielles du club avant le match.",
