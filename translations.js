@@ -1,5 +1,6 @@
 window.RSB_TRANSLATIONS = {
   fr: {
+    navStandings:"Classement",
     contactTitle:"Contactez-nous",
     brandSub:"La passion orange", navClub:"Le club", navHonours:"Palmarès", navSquad:"Onze de départ", navMatch:"Prochain match",
     heroEyebrow:"UN CLUB · UNE VILLE · UNE PASSION", heroTitle:"Fiers d’être<br><em>orange et noir.</em>",
@@ -24,6 +25,7 @@ window.RSB_TRANSLATIONS = {
     profileLink:"Voir le profil", profileEyebrow:"FICHE JOUEUR", profileIntro:"Découvrez le profil du joueur.", profileBioTitle:"Présentation", profileBioText:"Cette fiche est prête à accueillir une biographie vérifiée : parcours, qualités sur le terrain et moments marquants. Les informations détaillées seront ajoutées lorsqu’elles auront été confirmées.", profileDetailsTitle:"Informations", profilePositionLabel:"Poste", profileNumberLabel:"Numéro affiché", profileNationalityLabel:"Nationalité", profileNationalityValue:"À compléter", profileDetailsPending:"Les statistiques et le parcours sont à compléter à partir de sources fiables.", backToSquad:"Retour à l’effectif"
   },
   en: {
+    navStandings:"Standings",
     contactTitle:"Contact us",
     brandSub:"The orange passion", navClub:"The club", navHonours:"Honours", navSquad:"Starting XI", navMatch:"Next match",
     heroEyebrow:"ONE CLUB · ONE CITY · ONE PASSION", heroTitle:"Proud to be<br><em>orange and black.</em>",
@@ -48,6 +50,7 @@ window.RSB_TRANSLATIONS = {
     profileLink:"View profile", profileEyebrow:"PLAYER PROFILE", profileIntro:"Discover the player’s profile.", profileBioTitle:"About the player", profileBioText:"This page is ready for a verified biography, including career history, strengths on the pitch and key moments. Detailed information will be added once confirmed.", profileDetailsTitle:"Information", profilePositionLabel:"Position", profileNumberLabel:"Displayed number", profileNationalityLabel:"Nationality", profileNationalityValue:"To be completed", profileDetailsPending:"Statistics and career details should be completed using reliable sources.", backToSquad:"Back to the squad"
   },
   ar: {
+    navStandings:"الترتيب",
     contactTitle:"اتصل بنا",
     brandSub:"الشغف البرتقالي", navClub:"النادي", navHonours:"الألقاب", navSquad:"التشكيلة", navMatch:"المباراة القادمة",
     heroEyebrow:"نادٍ واحد · مدينة واحدة · شغف واحد", heroTitle:"فخورون بألوان<br><em>البرتقالي والأسود.</em>",
