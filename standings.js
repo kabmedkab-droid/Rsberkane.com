@@ -5,7 +5,7 @@
     ["IR Tanger",9,9,9,14],["Raja Casablanca",8,9,8,12],["Agadir",10,16,16,12],
     ["RS Berkane",7,7,4,11],["FAR Rabat",7,9,6,11],["Widad Temara",9,12,10,11],
     ["Maghreb Fez",7,6,5,11],["Difaa El Jadidi",8,16,16,11],["Union Touarga",9,6,7,11],
-    ["FUS Rabat",9,7,8,10],["Amal Tiznit",9,10,14,9],["Moghreb Tetouan",10,4,12,7]
+    ["FUS Rabat",9,7,8,10],["Amal Tiznit",9,10,14,9],["Moghreb Tetouan",10,4,12,7],["Renaissance Zemamra",10,8,18,3]
   ];
   var TEXT = {
     fr: ["Classement", "Équipe", "J", "Buts", "Pts"],
