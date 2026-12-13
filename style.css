@@ -195,3 +195,9 @@ h1 em,h2 em{font-style:normal;color:var(--orange)}
 [dir="rtl"] .profile-card{direction:rtl}
 [dir="rtl"] .profile-portrait:before{left:auto;right:-7px}
 @media(max-width:650px){.profile-card{grid-template-columns:1fr}.profile-portrait{min-height:300px}.profile-portrait img{height:280px;max-width:260px}.profile-copy{padding:26px}.profile-main{padding-top:35px}.profile-details{grid-template-columns:1fr 1fr}}
+@media (max-width: 900px) {
+  [dir="rtl"] *:has(> a[href^="mailto:"]) {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+}
