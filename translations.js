@@ -75,3 +75,29 @@ window.RSB_TRANSLATIONS = {
     profileLink:"عرض الملف", profileEyebrow:"بطاقة اللاعب", profileIntro:"اكتشفوا الملف التعريفي للاعب.", profileBioTitle:"نبذة عن اللاعب", profileBioText:"هذه الصفحة مخصصة لإضافة نبذة موثوقة عن اللاعب، ومسيرته الكروية، ومميزاته داخل الملعب وأبرز محطاته. ستتم إضافة التفاصيل بعد التأكد منها.", profileDetailsTitle:"معلومات", profilePositionLabel:"المركز", profileNumberLabel:"الرقم المعروض", profileNationalityLabel:"الجنسية", profileNationalityValue:"يُستكمل لاحقاً", profileDetailsPending:"يجب استكمال الإحصائيات والمسيرة اعتماداً على مصادر موثوقة.", backToSquad:"العودة إلى التشكيلة"
   }
 };
+Object.assign(window.RSB_TRANSLATIONS.fr, {
+  competition:"LIGUE DES CHAMPIONS CAF · GROUPE C · JOURNÉE 3",
+  zemmamra:"Simba SC",
+  home:"À domicile", away:"À l’extérieur",
+  matchDate:"Samedi 19 décembre 2026",
+  matchTime:"19h00 (heure du Maroc)",
+  stadium:"Stade municipal de Berkane"
+});
+
+Object.assign(window.RSB_TRANSLATIONS.en, {
+  competition:"CAF CHAMPIONS LEAGUE · GROUP C · MATCHDAY 3",
+  zemmamra:"Simba SC",
+  home:"Home", away:"Away",
+  matchDate:"Saturday, 19 December 2026",
+  matchTime:"19:00 (Morocco time)",
+  stadium:"Berkane Municipal Stadium"
+});
+
+Object.assign(window.RSB_TRANSLATIONS.ar, {
+  competition:"دوري أبطال إفريقيا · المجموعة C · الجولة 3",
+  zemmamra:"سيمبا التنزاني",
+  home:"داخل الميدان", away:"خارج الميدان",
+  matchDate:"السبت 19 دجنبر 2026",
+  matchTime:"19:00 بتوقيت المغرب",
+  stadium:"الملعب البلدي ببركان"
+});
