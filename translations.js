@@ -76,28 +76,28 @@ window.RSB_TRANSLATIONS = {
   }
 };
 Object.assign(window.RSB_TRANSLATIONS.fr, {
-  competition:"LIGUE DES CHAMPIONS CAF · GROUPE C · JOURNÉE 3",
-  zemmamra:"Simba SC",
+  competition:"BOTOLA PRO · JOURNÉE 11",
+  zemmamra:"WS Témara",
   home:"À domicile", away:"À l’extérieur",
-  matchDate:"Samedi 19 décembre 2026",
-  matchTime:"19h00 (heure du Maroc)",
+  matchDate:"Mercredi 23 décembre 2026",
+  matchTime:"16h00 (heure du Maroc)",
   stadium:"Stade municipal de Berkane"
 });
 
 Object.assign(window.RSB_TRANSLATIONS.en, {
-  competition:"CAF CHAMPIONS LEAGUE · GROUP C · MATCHDAY 3",
-  zemmamra:"Simba SC",
+  competition:"BOTOLA PRO · MATCHDAY 11",
+  zemmamra:"WS Temara",
   home:"Home", away:"Away",
-  matchDate:"Saturday, 19 December 2026",
-  matchTime:"19:00 (Morocco time)",
+  matchDate:"Wednesday, 23 December 2026",
+  matchTime:"16:00 (Morocco time)",
   stadium:"Berkane Municipal Stadium"
 });
 
 Object.assign(window.RSB_TRANSLATIONS.ar, {
-  competition:"دوري أبطال إفريقيا · المجموعة C · الجولة 3",
-  zemmamra:"سيمبا التنزاني",
+  competition:"البطولة الاحترافية · الجولة 11",
+  zemmamra:"وداد تمارة",
   home:"داخل الميدان", away:"خارج الميدان",
-  matchDate:"السبت 19 دجنبر 2026",
-  matchTime:"19:00 بتوقيت المغرب",
+  matchDate:"الأربعاء 23 دجنبر 2026",
+  matchTime:"16:00 بتوقيت المغرب",
   stadium:"الملعب البلدي ببركان"
 });
