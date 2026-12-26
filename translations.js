@@ -76,28 +76,28 @@ window.RSB_TRANSLATIONS = {
   }
 };
 Object.assign(window.RSB_TRANSLATIONS.fr, {
-  competition:"BOTOLA PRO · JOURNÉE 11",
-  zemmamra:"WS Témara",
-  home:"À domicile", away:"À l’extérieur",
-  matchDate:"Mercredi 23 décembre 2026",
-  matchTime:"16h00 (heure du Maroc)",
-  stadium:"Stade municipal de Berkane"
+  competition:"BOTOLA PRO",
+  zemmamra:"DHJ",
+  home:"À l’extérieur", away:"À domicile",
+  matchDate:"Dimanche 27 décembre 2026",
+  matchTime:"20h00 (heure du Maroc)",
+  stadium:"El Jadida"
 });
 
 Object.assign(window.RSB_TRANSLATIONS.en, {
-  competition:"BOTOLA PRO · MATCHDAY 11",
-  zemmamra:"WS Temara",
-  home:"Home", away:"Away",
-  matchDate:"Wednesday, 23 December 2026",
-  matchTime:"16:00 (Morocco time)",
-  stadium:"Berkane Municipal Stadium"
+  competition:"BOTOLA PRO",
+  zemmamra:"DHJ",
+  home:"Away", away:"Home",
+  matchDate:"Sunday, 27 December 2026",
+  matchTime:"20:00 (Morocco time)",
+  stadium:"El Jadida"
 });
 
 Object.assign(window.RSB_TRANSLATIONS.ar, {
-  competition:"البطولة الاحترافية · الجولة 11",
-  zemmamra:"وداد تمارة",
-  home:"داخل الميدان", away:"خارج الميدان",
-  matchDate:"الأربعاء 23 دجنبر 2026",
-  matchTime:"16:00 بتوقيت المغرب",
-  stadium:"الملعب البلدي ببركان"
+  competition:"البطولة الاحترافية",
+  zemmamra:"الدفاع الحسني الجديدي",
+  home:"خارج الميدان", away:"داخل الميدان",
+  matchDate:"الأحد 27 دجنبر 2026",
+  matchTime:"20:00 بتوقيت المغرب",
+  stadium:"الجديدة"
 });
